@@ -65,7 +65,7 @@
     "lighthouse": "^13.6.0",
     "prettier": "^3.9.10",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.1",
+    "typescript-eslint": "^8.74.0",
     "vite": "^8.3.5",
     "vitest": "^5.0.5"
   },
